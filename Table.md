@@ -1,0 +1,6 @@
+|        | Cypress          |        | Cypress          |        | Microchip       |        | Microchip   |        | Microchip | Renesas             |        | Renesas | NXP           |        | TI               |        |
+|--------|------------------|--------|------------------|--------|-----------------|--------|-------------|--------|-----------|---------------------|--------|---------|---------------|--------|------------------|--------|
+|        | 4000S & 4100S    |        | 4200             |        | AVRDA           |        | SAMD        |        | PIC       | RA                  |        | RX      | KE            |        | FR267x           |        |
+| Small  | CY8C4025LQI-S411 | QFN24  | CY8C4245PVI-482  | SSOP24 | AVR128DA32-I/PT | TQFP32 | ATSAMD20E16 | TQFP32 |           | R7FA2E1A93CFJ#AA0   | LQFP32 |         | -             | -      | MSP430FR2676TRHB | QFN32  |
+| Medium | CY8C4025LQI-S413 | QFN40  | CY8C4245AXI-483  | LQFP44 | AVR128DA48-I/PT | TQFP48 | ATSAMD20G16 | TQFP48 |           | ﻿﻿R7FA2E1A93CFL#AA0 | LQFP48 |         | MKE14Z64VLF4R | LQFP48 | MSP430FR2676TPT  | LQFP48 |
+| Large  | CY8C4146AZI-S455 | TQFP64 | CY8C4246LTI-M445 | QFN68  | AVR128DA64-I/PT | TQFP64 | ATSAMD20J16 | TQFP64 |           | ﻿﻿R7FA2E1A93CFM#AA0 | LQFP64 |         | MKE14Z128VLH7 | LQFP64 | -                | -      |
